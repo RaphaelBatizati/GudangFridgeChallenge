@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Smart HAS — Flutter (Opção B: Aprimoramento da Solução Flutter)
 
@@ -58,3 +59,6 @@ lib/
 Veja `docs/JUSTIFICATIVA_TECNICA.md` e `docs/ROADMAP.md`.
 
 
+=======
+# GudangFridgeChallenge
+>>>>>>> d947f9121c2f682686fda821bba4c4cebf0def13
