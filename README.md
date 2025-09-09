@@ -1,6 +1,6 @@
-<<<<<<< HEAD
 
-# Smart HAS — Flutter (Opção B: Aprimoramento da Solução Flutter)
+
+# Smart HAS — Flutter 
 
 Sistema inteligente para apoiar decisões e promover bem-estar (Sociedade 5.0).
 Esta base demonstra **evolução técnica** com:
